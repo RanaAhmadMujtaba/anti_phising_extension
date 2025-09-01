@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Phishing Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>
+        <img src="icon48.png" style="width: 24px; vertical-align: middle; margin-right: 8px;">
+        PhishGuard
+      </h1>
+      <p>Scan Suspicious Emails or Links in Real Time</p>
+    </header>
+
+    <section>
+      <label for="urlInput">Enter URL:</label>
+      <input type="text" id="urlInput" placeholder="https://example.com">
+      <label>*URL Detection is under Development</label>
+      <button id="scanUrlBtn">Scan URL</button>
+    </section>
+
+    <section>
+      <label for="emailInput">Paste Email Content:</label>
+      <textarea id="emailInput" rows="5" placeholder="Paste Email Content Here..."></textarea>
+      <button id="scanEmailBtn">Scan Email</button>
+    </section>
+
+    <hr>
+
+    <section class="toggle-row">
+      <span class="toggle-text">Auto-scan this page</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="autoScanToggle">
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <button id="scanPageBtn" style="margin-top: 10px;">Scan This Page</button>
+
+    <!-- Result box (optional message will appear here) -->
+    <div id="resultBox" style="margin-top: 12px;"></div>
+  </div>
+
+<div id="feedbackBox" style="display: none; margin-top: 10px; text-align: center;">
+  <p style="margin: 6px 0; color: #aefcae;">Was this detection correct?</p>
+  <div class="feedback-buttons">
+    <button class="feedback-btn" id="feedback-yes">Yes</button>
+    <button class="feedback-btn" id="feedback-no">No</button>
+  </div>
+</div>
+
+
+
+  <script src="popup.js"></script>
+  <script src="matrix.js"></script>
+
+</body>
+</html>

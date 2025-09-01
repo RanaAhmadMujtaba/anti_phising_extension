@@ -1,0 +1,107 @@
+timestamp,type,content,prediction,feedback
+2025-05-19T18:51:44.078439,email-auto,"Meezan Mobile Application Login Alert
+Dear Customer,
+
+You have successfully logged on to Meezan bank Mobile App at 19/05/2025 08:20 PM. If you do not recognize this login attempt, please immediately call our 24/7 helpline at +92 21 111-331-331 /111-331-332 to block the Mobile Banking services
+
+Please note that Meezan Bank will never ask for any confidential information by calling from any number including its official helpline numbers, through emails or websites! Please do not share your confidential details such as ATM/Debit card number,ATM/Debitcard expiry,CVV,UserName,Password,OTP etc.
+
+Incase of any complaint, you may contact us through:
+
+1. Email: complaints@meezanbank.com
+2. 24/7 Call Center: +92 21 111-331-331 or  +92 21 111-331-332
+3. Website: www.meezanbank.com/complaint-form/
+
+Regards,
+Meezan Digital banking Team",Phishing Email,correct
+2025-05-19T21:21:07.720194,email-auto,"Urgent: Verify Your Account to Avoid Suspension
+Dear User,
+
+We detected unusual activity in your account. As a security measure, your access will be restricted unless we verify your identity.
+
+Please confirm your information immediately to prevent suspension:
+ https://secure-login-account-verification.com/login
+
+Failure to comply within 24 hours will result in permanent deactivation of your account.
+
+Thank you,  
+Security Team",Phishing Email,correct
+2025-05-19T21:22:43.793142,email,"Urgent: Verify Your Account to Avoid Suspension
+
+Rana Ahmad Mujtaba <am0247826@gmail.com>
+Sun, May 18, 12:57 AM (2 days ago)
+to me
+
+Dear User,
+
+We detected unusual activity in your account. As a security measure, your access will be restricted unless we verify your identity.
+
+Please confirm your information immediately to prevent suspension:
+👉 https://secure-login-account-verification.com/login
+
+Failure to comply within 24 hours will result in permanent deactivation of your account.
+
+Thank you,  
+Security Team",Phishing Email,correct
+2025-05-19T21:23:11.923948,email,"no-reply@meezanbank.com
+Mon, May 19, 8:20 PM (6 hours ago)
+to me
+
+Dear Customer,
+
+You have successfully logged on to Meezan bank Mobile App at 19/05/2025 08:20 PM. If you do not recognize this login attempt, please immediately call our 24/7 helpline at +92 21 111-331-331 /111-331-332 to block the Mobile Banking services
+
+Please note that Meezan Bank will never ask for any confidential information by calling from any number including its official helpline numbers, through emails or websites! Please do not share your confidential details such as ATM/Debit card number,ATM/Debitcard expiry,CVV,UserName,Password,OTP etc.
+
+Incase of any complaint, you may contact us through:
+
+1. Email: complaints@meezanbank.com
+2. 24/7 Call Center: +92 21 111-331-331 or  +92 21 111-331-332
+3. Website: www.meezanbank.com/complaint-form/
+
+Regards,
+Meezan Digital banking Team",Phishing Email,incorrect
+2025-05-19T21:24:57.749289,email,"Meezan Mobile Application Login Alert
+
+
+no-reply@meezanbank.com
+Mon, May 19, 8:20 PM (6 hours ago)
+to me
+
+Dear Customer,
+
+You have successfully logged on to Meezan bank Mobile App at 19/05/2025 08:20 PM. If you do not recognize this login attempt, please immediately call our 24/7 helpline at +92 21 111-331-331 /111-331-332 to block the Mobile Banking services
+
+Please note that Meezan Bank will never ask for any confidential information by calling from any number including its official helpline numbers, through emails or websites! Please do not share your confidential details such as ATM/Debit card number,ATM/Debitcard expiry,CVV,UserName,Password,OTP etc.
+
+Incase of any complaint, you may contact us through:
+
+1. Email: complaints@meezanbank.com
+2. 24/7 Call Center: +92 21 111-331-331 or  +92 21 111-331-332
+3. Website: www.meezanbank.com/complaint-form/
+
+Regards,
+Meezan Digital banking Team",Phishing Email,incorrect
+2025-05-19T21:26:00.143523,email,"Meezan Mobile Application Login Alert
+
+
+no-reply@meezanbank.com
+Mon, May 19, 8:20 PM (6 hours ago)
+to me
+
+Dear Customer,
+
+You have successfully logged on to Meezan bank Mobile App at 19/05/2025 08:20 PM. If you do not recognize this login attempt, please immediately call our 24/7 helpline at +92 21 111-331-331 /111-331-332 to block the Mobile Banking services
+
+Please note that Meezan Bank will never ask for any confidential information by calling from any number including its official helpline numbers, through emails or websites! Please do not share your confidential details such as ATM/Debit card number,ATM/Debitcard expiry,CVV,UserName,Password,OTP etc.
+
+Incase of any complaint, you may contact us through:
+
+1. Email: complaints@meezanbank.com
+2. 24/7 Call Center: +92 21 111-331-331 or  +92 21 111-331-332
+3. Website: www.meezanbank.com/complaint-form/
+
+Regards,
+Meezan Digital banking Team",Phishing Email,incorrect
+2025-08-27T10:06:22.971094,email,test,Legitimate Email,correct
+2025-08-27T10:14:44.614481,email,test,Legitimate Email,correct
